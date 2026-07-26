@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Petecho — Support & Sales</title>
+<meta name="description" content="Contact the Petecho team for sales, support, warranty and partnership enquiries.">
+<meta property="og:title" content="Contact Petecho — Support & Sales">
+<meta property="og:description" content="Contact the Petecho team for sales, support, warranty and partnership enquiries.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+<div id="page-loader"><div class="spinner" role="status" aria-label="Loading"></div></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header id="site-nav"></header>
+<main id="main"><section class="page-head"><div class="container" data-aos="fade-up">
+  <div class="breadcrumb"><a href="/index.html">Home</a> / Contact</div>
+  <h1>Talk to Petecho</h1><p style="max-width:64ch">We reply to every message within one business day.</p></div></section>
+  <section class="container section" style="padding-top:0"><div class="grid grid-2">
+    <form class="card" id="contact-form" data-aos="fade-up">
+      <div class="field"><label for="ct-name">Your name</label><input id="ct-name" required></div>
+      <div class="field"><label for="ct-mail">Email</label><input id="ct-mail" type="email" required></div>
+      <div class="field"><label for="ct-subject">Subject</label><input id="ct-subject" required></div>
+      <div class="field"><label for="ct-message">Message</label><textarea id="ct-message" rows="5" required></textarea></div>
+      <button class="btn btn-block" type="submit">Send message</button>
+    </form>
+    <div class="card" data-aos="fade-up"><div class="card-title"><i class="fa-solid fa-headset"></i> Contact details</div><div id="contact-info"></div>
+      <a class="btn btn-ghost btn-block mt-2" href="https://drive.google.com/file/d/1FFU5XnPKIYYAjhaxhWUH8ItvMZzAqLcz/view?usp=sharing" target="_blank" rel="noopener"><i class="fa-brands fa-android"></i> Download Android App</a></div>
+  </div></section></main>
+  <script>document.addEventListener("DOMContentLoaded",function(){
+    var c=DB.content().contact;
+    document.getElementById("contact-info").innerHTML='<div class="kv"><span>Email</span><strong>'+PE.esc(c.email)+'</strong></div>'+
+      '<div class="kv"><span>Phone</span><strong>'+PE.esc(c.phone)+'</strong></div>'+
+      '<div class="kv"><span>Office</span><strong>'+PE.esc(c.address)+'</strong></div>'+
+      '<div class="kv"><span>Hours</span><strong>'+PE.esc(c.hours)+'</strong></div>';
+    document.getElementById("contact-form").addEventListener("submit",function(e){e.preventDefault();e.target.reset();PE.toast("Thanks! Your message has been sent.","success");});
+  });</script>
+<footer id="site-footer"></footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+<script src="/js/store.js"></script>
+<script src="/js/script.js"></script>
+
+</body>
+</html>

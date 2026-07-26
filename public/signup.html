@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your account — Petecho</title>
+<meta name="description" content="Create a free Petecho account to register pets, pair a smart collar and shop Petecho hardware.">
+<meta property="og:title" content="Create your account — Petecho">
+<meta property="og:description" content="Create a free Petecho account to register pets, pair a smart collar and shop Petecho hardware.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+<div id="page-loader"><div class="spinner" role="status" aria-label="Loading"></div></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header id="site-nav"></header>
+<main id="main"><div class="auth-wrap">
+  <aside class="auth-aside">
+    <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">Petecho</span>
+    <h2>Start protecting your pet today</h2>
+    <p>Join thousands of Filipino pet parents keeping their companions safe with GPS, live camera and geofencing.</p>
+    <ul>
+      <li><i class="fa-solid fa-circle-check"></i> Live GPS tracking with 3-metre accuracy</li>
+      <li><i class="fa-solid fa-circle-check"></i> Safe zones with instant geofence alerts</li>
+      <li><i class="fa-solid fa-circle-check"></i> Lost Pet Mode with shareable tracking links</li>
+      <li><i class="fa-solid fa-circle-check"></i> Shop, subscribe and track orders in one place</li>
+    </ul>
+  </aside>
+  <section class="auth-panel"><div class="auth-card" data-aos="fade-up">
+    <h1>Create account</h1><p>It takes less than a minute.</p>
+    <form id="signup-form" novalidate>
+      <div class="field"><label for="s-name">Full name</label><input id="s-name" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="s-email">Email address</label><input id="s-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="s-mobile">Mobile number</label><input id="s-mobile" name="mobile" autocomplete="tel" placeholder="+63 9XX XXX XXXX" required></div>
+      <div class="field"><label for="s-pass">Password</label>
+        <div class="password-wrap"><input id="s-pass" name="password" type="password" autocomplete="new-password" required>
+        <button type="button" class="password-toggle" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div>
+        <div class="strength" id="strength"><span></span></div></div>
+      <div class="field"><label for="s-conf">Confirm password</label>
+        <div class="password-wrap"><input id="s-conf" name="confirm" type="password" autocomplete="new-password" required>
+        <button type="button" class="password-toggle" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+      <label class="checkbox-row" style="font-weight:500"><input type="checkbox" name="terms"> I agree to the <a href="/terms.html">Terms</a> and <a href="/privacy.html">Privacy Policy</a></label>
+      <button class="btn btn-block mt-2" type="submit">Create account</button>
+    </form>
+    <p class="auth-alt">Already have an account? <a href="/login.html">Sign in</a></p>
+  </div></section>
+</div></main>
+<footer id="site-footer"></footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+<script src="/js/store.js"></script>
+<script src="/js/script.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

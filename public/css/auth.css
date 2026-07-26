@@ -1,0 +1,41 @@
+/* Petecho — authentication pages */
+.auth-wrap {
+  min-height: calc(100vh - var(--header-h));
+  display: grid; grid-template-columns: 1.05fr 1fr; align-items: stretch;
+}
+@media (max-width: 900px) { .auth-wrap { grid-template-columns: 1fr; } .auth-aside { display: none; } }
+
+.auth-aside {
+  background: linear-gradient(160deg, var(--blue-500), var(--blue-700));
+  color: #fff; padding: clamp(2rem, 5vw, 4rem); display: flex; flex-direction: column; justify-content: center;
+}
+.auth-aside h2, .auth-aside p, .auth-aside li { color: #fff; }
+.auth-aside ul { list-style: none; padding: 0; display: grid; gap: .9rem; margin-top: 1.5rem; }
+.auth-aside li { display: flex; gap: .7rem; align-items: flex-start; opacity: .95; }
+.auth-aside li i { margin-top: .25rem; }
+
+.auth-panel { display: grid; place-items: center; padding: clamp(1.5rem, 5vw, 3rem) 1rem; }
+.auth-card {
+  width: min(440px, 100%); background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: clamp(1.4rem, 4vw, 2.2rem); box-shadow: var(--shadow);
+}
+.auth-card h1 { font-size: 1.8rem; }
+.auth-alt { text-align: center; font-size: .9rem; color: var(--text-muted); margin-top: 1.2rem; }
+.password-wrap { position: relative; }
+.password-wrap input { padding-right: 2.8rem; }
+.password-toggle {
+  position: absolute; right: .4rem; top: 50%; transform: translateY(-50%);
+  background: none; border: none; color: var(--text-muted); cursor: pointer; padding: .5rem; border-radius: 50%;
+}
+.strength { height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; margin-top: .45rem; }
+.strength span { display: block; height: 100%; width: 0; background: var(--danger); transition: width .3s var(--ease), background .3s; }
+.demo-box {
+  background: var(--primary-soft); border-radius: var(--radius-sm); padding: .85rem 1rem;
+  font-size: .82rem; color: var(--primary-strong); margin-bottom: 1.2rem;
+}
+.demo-box b { display: block; }
+.demo-box button { margin-top: .5rem; }
+.auth-notice {
+  background: rgba(217,133,0,.14); color: var(--warning); border-radius: var(--radius-sm);
+  padding: .7rem .9rem; font-size: .85rem; margin-bottom: 1rem;
+}

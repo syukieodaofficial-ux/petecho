@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — Petecho</title>
+<meta name="description" content="Sign in to your Petecho account to track your pets, manage your collar and view orders.">
+<meta property="og:title" content="Sign in — Petecho">
+<meta property="og:description" content="Sign in to your Petecho account to track your pets, manage your collar and view orders.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+<div id="page-loader"><div class="spinner" role="status" aria-label="Loading"></div></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header id="site-nav"></header>
+<main id="main"><div class="auth-wrap">
+  <aside class="auth-aside">
+    <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">Petecho</span>
+    <h2>Welcome back to Petecho</h2>
+    <p>Join thousands of Filipino pet parents keeping their companions safe with GPS, live camera and geofencing.</p>
+    <ul>
+      <li><i class="fa-solid fa-circle-check"></i> Live GPS tracking with 3-metre accuracy</li>
+      <li><i class="fa-solid fa-circle-check"></i> Safe zones with instant geofence alerts</li>
+      <li><i class="fa-solid fa-circle-check"></i> Lost Pet Mode with shareable tracking links</li>
+      <li><i class="fa-solid fa-circle-check"></i> Shop, subscribe and track orders in one place</li>
+    </ul>
+  </aside>
+  <section class="auth-panel"><div class="auth-card" data-aos="fade-up">
+    <h1>Sign in</h1><p>Access your Petecho dashboard.</p>
+    <div id="auth-notice" class="auth-notice hidden"></div>
+    <div class="demo-box">
+      <b>Demo accounts</b>
+      Admin — admin@petecho.com / Admin123<br>Customer — user@petecho.com / User123
+      <div class="row mt-1">
+        <button class="btn btn-sm" data-demo="admin@petecho.com|Admin123">Use admin</button>
+        <button class="btn btn-sm btn-ghost" data-demo="user@petecho.com|User123">Use customer</button>
+      </div>
+    </div>
+    <form id="login-form" novalidate>
+      <div class="field"><label for="l-email">Email address</label><input id="l-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="l-pass">Password</label>
+        <div class="password-wrap"><input id="l-pass" name="password" type="password" autocomplete="current-password" required>
+        <button type="button" class="password-toggle" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+      <div class="row-between"><label class="checkbox-row" style="font-weight:500"><input type="checkbox" name="remember"> Remember me</label>
+        <a class="small" href="/forgot-password.html">Forgot password?</a></div>
+      <button class="btn btn-block mt-2" type="submit">Sign in</button>
+    </form>
+    <p class="auth-alt">New to Petecho? <a href="/signup.html">Create an account</a></p>
+  </div></section>
+</div></main>
+<footer id="site-footer"></footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+<script src="/js/store.js"></script>
+<script src="/js/script.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQs — Petecho Smart Pet Collar</title>
+<meta name="description" content="Answers to common questions about Petecho GPS accuracy, battery life, water resistance, Premium and delivery.">
+<meta property="og:title" content="FAQs — Petecho Smart Pet Collar">
+<meta property="og:description" content="Answers to common questions about Petecho GPS accuracy, battery life, water resistance, Premium and delivery.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+<div id="page-loader"><div class="spinner" role="status" aria-label="Loading"></div></div>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header id="site-nav"></header>
+<main id="main"><section class="page-head"><div class="container" data-aos="fade-up">
+  <div class="breadcrumb"><a href="/index.html">Home</a> / FAQs</div>
+  <h1>Frequently asked questions</h1><p style="max-width:64ch">Everything owners ask before and after buying Petecho.</p></div></section>
+  <section class="container section" style="padding-top:0"><div class="card" id="faq-list"></div></section></main>
+  <script>document.addEventListener("DOMContentLoaded",function(){
+    var c=DB.content();document.getElementById("faq-list").innerHTML=c.faqs.map(function(f){
+      return '<div class="accordion-item"><button class="accordion-btn">'+PE.esc(f.q)+'<i class="fa-solid fa-chevron-down"></i></button><div class="accordion-panel"><p>'+PE.esc(f.a)+'</p></div></div>';
+    }).join("");
+    document.querySelectorAll(".accordion-btn").forEach(function(btn){btn.addEventListener("click",function(){
+      var p=btn.nextElementSibling,open=p.style.maxHeight&&p.style.maxHeight!=="0px";
+      p.style.maxHeight=open?"0px":p.scrollHeight+"px";btn.setAttribute("aria-expanded",String(!open));});});
+  });</script>
+<footer id="site-footer"></footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+<script src="/js/store.js"></script>
+<script src="/js/script.js"></script>
+
+</body>
+</html>
